@@ -11,7 +11,10 @@
 #   origen: etiqueta opcional, p. ej. "Red de la Diáspora 2026" (se muestra al final de las áreas)
 #
 # Áreas usadas: Gobernanza, Políticas públicas, Datos, Educación,
-#   Lenguaje y habla, Visión e imágenes, Aprendizaje automático, Salud, Adopción, Safety
+#   Lenguaje y habla, Visión e imágenes, Aprendizaje automático, Salud, Adopción, Safety, Innovación
+#
+# Grupos de trabajo de la Diáspora 2026 (pestaña "Diáspora 2026" de la planilla):
+#   Innovación, Gobernanza, Adopción, Educación. Quien integra un grupo lleva siempre esa área.
 
 - nombre: "Juan Pablo Ruiz Nicolini"
   filiacion: "Fundar"
@@ -19,7 +22,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Gobierno de datos e IA, ciencia de datos"
-  categories: ["Políticas públicas", "Datos", "Gobernanza"]
+  categories: ["Gobernanza", "Políticas públicas", "Datos"]
   foto: "fotos/juan-pablo-ruiz-nicolini.jpg"
   links:
     - {url: "https://tuqmano.ar", texto: "Web"}
@@ -32,7 +35,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "IA y computación cuántica"
-  categories: ["Aprendizaje automático"]
+  categories: ["Innovación", "Aprendizaje automático"]
   foto: "fotos/matias-bilkis.jpg"
   links:
     - {url: "https://www.linkedin.com/in/matias-bilkis-8667501bb/", texto: "LinkedIn"}
@@ -55,7 +58,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Deep learning"
-  categories: ["Aprendizaje automático"]
+  categories: ["Innovación", "Aprendizaje automático"]
   foto: "fotos/enzo-ferrante.jpg"
   links:
     - {url: "https://eferrante.github.io/", texto: "Web"}
@@ -77,7 +80,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Políticas públicas (diseño de instrumentos, evaluación)"
-  categories: ["Políticas públicas"]
+  categories: ["Adopción", "Políticas públicas"]
   foto: "fotos/ezequiel-tacsir.jpg"
   links:
     - {url: "https://www.linkedin.com/in/etacsir/", texto: "LinkedIn"}
@@ -110,7 +113,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Procesamiento del habla y del lenguaje natural"
-  categories: ["Lenguaje y habla"]
+  categories: ["Innovación", "Lenguaje y habla"]
   foto: "fotos/luciana-ferrer.jpg"
   links:
     - {url: "https://www.liaa.dc.uba.ar/equipo/luciana-ferrer/", texto: "Perfil"}
@@ -121,7 +124,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Simulación, algoritmos, IA, datos"
-  categories: ["Aprendizaje automático", "Datos"]
+  categories: ["Innovación", "Aprendizaje automático", "Datos"]
   foto: "fotos/rodrigo-castro.jpg"
   links:
     - {url: "https://sedlab.dc.uba.ar/integrante/rodrigo-castro/", texto: "Perfil"}
@@ -143,7 +146,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Inteligencia artificial, procesamiento de imágenes"
-  categories: ["Visión e imágenes"]
+  categories: ["Innovación", "Visión e imágenes"]
   foto: "fotos/claudio-delrieux.jpg"
   links:
     - {url: "https://www.linkedin.com/in/claudio-delrieux-3308091/", texto: "LinkedIn"}
@@ -175,7 +178,7 @@
   region: "Exterior"
   origen: "Red de la Diáspora 2026"
   especialidad: "Gobierno electrónico y data commons"
-  categories: ["Datos", "Gobernanza"]
+  categories: ["Innovación", "Datos", "Gobernanza"]
   foto: "fotos/patricio-del-boca.jpg"
   links:
     - {url: "https://pdelboca.me", texto: "Web"}
@@ -206,7 +209,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Intersección entre tecnología y sociedad"
-  categories: ["Gobernanza", "Políticas públicas", "Datos"]
+  categories: ["Innovación", "Gobernanza", "Políticas públicas", "Datos"]
   foto: "fotos/daniel-yankelevich.jpg"
   links:
     - {url: "https://www.linkedin.com/in/dyankele/", texto: "LinkedIn"}
@@ -247,7 +250,7 @@
   region: "Exterior"
   origen: "Red de la Diáspora 2026"
   especialidad: "IA aplicada"
-  categories: ["Aprendizaje automático"]
+  categories: ["Innovación", "Aprendizaje automático"]
   foto: "fotos/carlos-greg-diuk.jpg"
   links:
     - {url: "https://carlosdiuk.github.io/", texto: "Web"}
@@ -353,7 +356,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Diseño de iniciativas de IA, adopción"
-  categories: ["Adopción"]
+  categories: ["Innovación", "Adopción"]
   foto: "fotos/ernesto-mislej.jpg"
   links:
     - {url: "https://www.linkedin.com/in/emislej/", texto: "LinkedIn"}
@@ -374,7 +377,7 @@
   region: "Argentina"
   origen: "Red de la Diáspora 2026"
   especialidad: "Gobernanza, industria del software, ingeniería y arquitectura de software, gestión de proyectos, recursos humanos, datos"
-  categories: ["Gobernanza", "Datos"]
+  categories: ["Innovación", "Gobernanza", "Datos"]
   foto: "fotos/gustavo-guaragna.jpg"
   links:
     - {url: "https://www.linkedin.com/in/gustavoguaragna/", texto: "LinkedIn"}
