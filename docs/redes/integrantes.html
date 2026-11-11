@@ -518,12 +518,23 @@ ul.task-list li input[type="checkbox"] {
   margin: 0.6rem 0;
 }
 
-.catalogo-area {
+.catalogo-card a.catalogo-area {
   font-size: 0.75rem;
   padding: 0.15rem 0.55rem;
   border-radius: 999px;
   background: var(--hover-color);
   color: var(--accent-color);
+  border-bottom: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.catalogo-card a.catalogo-area:hover,
+.catalogo-card a.catalogo-area:focus {
+  background: var(--accent-color);
+  color: #ffffff;
+  border-bottom: none;
 }
 
 .catalogo-links {
@@ -535,7 +546,6 @@ ul.task-list li input[type="checkbox"] {
 
 .catalogo-card a.catalogo-origen {
   display: inline-block;
-  margin-bottom: 0.35rem;
   font-size: 0.75rem;
   padding: 0.15rem 0.55rem;
   border-radius: 999px;
@@ -722,16 +732,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Adolfo Kvitca</h3>
     <p class="catalogo-filiacion listing-filiacion">Fundar</p>
     <p class="catalogo-ubicacion listing-ubicacion">Uruguay</p>
     <p class="catalogo-especialidad listing-especialidad">Educación</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Educación</span>
+        <a class="catalogo-area" href="#category=Educaci%C3%B3n" title="Ver integrantes de Educación" onclick="window.quartoListingCategory('RWR1Y2FjaSVDMyVCM24='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Educación</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -751,16 +761,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Agustina Brizio</h3>
     <p class="catalogo-filiacion listing-filiacion">The Datasphere Initiative</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Gobernanza</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -780,14 +790,14 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Agustín Gravano</h3>
     <p class="catalogo-filiacion listing-filiacion">UTDT y CONICET</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Procesamiento del lenguaje natural y del habla</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Lenguaje y habla</span>
+        <a class="catalogo-area" href="#category=Lenguaje%20y%20habla" title="Ver integrantes de Lenguaje y habla" onclick="window.quartoListingCategory('TGVuZ3VhamUlMjB5JTIwaGFibGE='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Lenguaje y habla</a>
+      
       
     </div>
     
@@ -807,18 +817,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Andrea Paula Goldin</h3>
     <p class="catalogo-filiacion listing-filiacion">Laboratorio de Neurociencia (UTDT) – CONICET</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Neurociencias, ciencias cognitivas y del comportamiento</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Educación</span>
+        <a class="catalogo-area" href="#category=Educaci%C3%B3n" title="Ver integrantes de Educación" onclick="window.quartoListingCategory('RWR1Y2FjaSVDMyVCM24='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Educación</a>
       
-        <span class="catalogo-area">Salud</span>
+        <a class="catalogo-area" href="#category=Salud" title="Ver integrantes de Salud" onclick="window.quartoListingCategory('U2FsdWQ='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Salud</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -838,16 +848,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Carlos Greg Diuk</h3>
     <p class="catalogo-filiacion listing-filiacion">Meta</p>
     <p class="catalogo-ubicacion listing-ubicacion">Mountain View, Estados Unidos</p>
     <p class="catalogo-especialidad listing-especialidad">IA aplicada</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -867,16 +877,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Carlos Sarraute</h3>
     <p class="catalogo-filiacion listing-filiacion">Instituto Tecnológico de Buenos Aires (ITBA)</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Ciencia de datos, ciencia de redes, seguridad informática</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
       
     </div>
     
@@ -896,16 +906,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Claudio Delrieux</h3>
     <p class="catalogo-filiacion listing-filiacion">Universidad Nacional del Sur y CONICET</p>
     <p class="catalogo-ubicacion listing-ubicacion">Bahía Blanca, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Inteligencia artificial, procesamiento de imágenes</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Visión e imágenes</span>
+        <a class="catalogo-area" href="#category=Visi%C3%B3n%20e%20im%C3%A1genes" title="Ver integrantes de Visión e imágenes" onclick="window.quartoListingCategory('VmlzaSVDMyVCM24lMjBlJTIwaW0lQzMlQTFnZW5lcw=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Visión e imágenes</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -925,20 +935,20 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Daniel Yankelevich</h3>
     <p class="catalogo-filiacion listing-filiacion">Fundar</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Intersección entre tecnología y sociedad</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -958,18 +968,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Darío Judzik</h3>
     <p class="catalogo-filiacion listing-filiacion">Universidad Torcuato Di Tella</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Futuro del trabajo y la producción con IA</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Adopción</span>
+        <a class="catalogo-area" href="#category=Adopci%C3%B3n" title="Ver integrantes de Adopción" onclick="window.quartoListingCategory('QWRvcGNpJUMzJUIzbg=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Adopción</a>
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -989,18 +999,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Diego H. Milone</h3>
     <p class="catalogo-filiacion listing-filiacion">sinc(i), CONICET y UNL</p>
     <p class="catalogo-ubicacion listing-ubicacion">Santa Fe, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Deep learning y LLMs, bioinformática, señales e imágenes médicas, equidad y sesgo de modelos, procesamiento de audio, agrotecnología y monitoreo acústico de ganado</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
       
-        <span class="catalogo-area">Salud</span>
+        <a class="catalogo-area" href="#category=Salud" title="Ver integrantes de Salud" onclick="window.quartoListingCategory('U2FsdWQ='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Salud</a>
       
-        <span class="catalogo-area">Visión e imágenes</span>
+        <a class="catalogo-area" href="#category=Visi%C3%B3n%20e%20im%C3%A1genes" title="Ver integrantes de Visión e imágenes" onclick="window.quartoListingCategory('VmlzaSVDMyVCM24lMjBlJTIwaW0lQzMlQTFnZW5lcw=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Visión e imágenes</a>
+      
       
     </div>
     
@@ -1020,18 +1030,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Eduardo Levy Yeyati</h3>
     <p class="catalogo-filiacion listing-filiacion">Universidad Torcuato Di Tella</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina – Washington DC, Estados Unidos</p>
     <p class="catalogo-especialidad listing-especialidad">Futuro del trabajo, estrategia de IA</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Adopción</span>
+        <a class="catalogo-area" href="#category=Adopci%C3%B3n" title="Ver integrantes de Adopción" onclick="window.quartoListingCategory('QWRvcGNpJUMzJUIzbg=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Adopción</a>
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
+      
       
     </div>
     
@@ -1051,16 +1061,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Enzo Ferrante</h3>
     <p class="catalogo-filiacion listing-filiacion">CONICET, UBA e ITBA</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Deep learning</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1080,14 +1090,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Ernesto Mislej</h3>
     <p class="catalogo-filiacion listing-filiacion">7Puentes S.A.</p>
     <p class="catalogo-ubicacion listing-ubicacion">Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Diseño de iniciativas de IA, adopción</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Adopción</span>
+        <a class="catalogo-area" href="#category=Adopci%C3%B3n" title="Ver integrantes de Adopción" onclick="window.quartoListingCategory('QWRvcGNpJUMzJUIzbg=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Adopción</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1107,16 +1119,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Ezequiel Tacsir</h3>
     <p class="catalogo-filiacion listing-filiacion">CINVE (Uruguay); investigador afiliado a Analytica y CIPPEC</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Políticas públicas (diseño de instrumentos, evaluación)</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1136,14 +1148,14 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Francisco Traversaro Varela</h3>
     <p class="catalogo-filiacion listing-filiacion">Universidad Torcuato Di Tella</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">IA agéntica</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
       
     </div>
     
@@ -1163,18 +1175,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Guadalupe Dorna</h3>
     <p class="catalogo-filiacion listing-filiacion">Universidad Torcuato Di Tella</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Educación, políticas públicas, evaluación de impacto</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Educación</span>
+        <a class="catalogo-area" href="#category=Educaci%C3%B3n" title="Ver integrantes de Educación" onclick="window.quartoListingCategory('RWR1Y2FjaSVDMyVCM24='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Educación</a>
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1194,16 +1206,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Gustavo Guaragna</h3>
     <p class="catalogo-filiacion listing-filiacion">Cessi</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Gobernanza, industria del software, ingeniería y arquitectura de software, gestión de proyectos, recursos humanos, datos</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1223,20 +1237,20 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Juan Pablo Ruiz Nicolini</h3>
     <p class="catalogo-filiacion listing-filiacion">Fundar</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Gobierno de datos e IA, ciencia de datos</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1260,18 +1274,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Leandro Bugnon</h3>
     <p class="catalogo-filiacion listing-filiacion">sinc(i) – UNL – CONICET</p>
     <p class="catalogo-ubicacion listing-ubicacion">Santa Fe, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Bioinformática, AI safety</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
       
-        <span class="catalogo-area">Salud</span>
+        <a class="catalogo-area" href="#category=Salud" title="Ver integrantes de Salud" onclick="window.quartoListingCategory('U2FsdWQ='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Salud</a>
       
-        <span class="catalogo-area">Safety</span>
+        <a class="catalogo-area" href="#category=Safety" title="Ver integrantes de Safety" onclick="window.quartoListingCategory('U2FmZXR5'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Safety</a>
+      
       
     </div>
     
@@ -1291,16 +1305,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Leonardo Pepino</h3>
     <p class="catalogo-filiacion listing-filiacion">Google DeepMind</p>
     <p class="catalogo-ubicacion listing-ubicacion">Estados Unidos</p>
     <p class="catalogo-especialidad listing-especialidad">Procesamiento de habla y audio, aprendizaje profundo, LLMs</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Lenguaje y habla</span>
+        <a class="catalogo-area" href="#category=Lenguaje%20y%20habla" title="Ver integrantes de Lenguaje y habla" onclick="window.quartoListingCategory('TGVuZ3VhamUlMjB5JTIwaGFibGE='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Lenguaje y habla</a>
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
       
     </div>
     
@@ -1320,16 +1334,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Luciana Ferrer</h3>
     <p class="catalogo-filiacion listing-filiacion">Instituto de Ciencias de la Computación, CONICET-UBA</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Procesamiento del habla y del lenguaje natural</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Lenguaje y habla</span>
+        <a class="catalogo-area" href="#category=Lenguaje%20y%20habla" title="Ver integrantes de Lenguaje y habla" onclick="window.quartoListingCategory('TGVuZ3VhamUlMjB5JTIwaGFibGE='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Lenguaje y habla</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1349,16 +1363,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Luciano Del Corro</h3>
     <p class="catalogo-filiacion listing-filiacion">Universidad de San Andrés</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Eficiencia de LLMs, sistemas agénticos, procesamiento de lenguaje natural</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Lenguaje y habla</span>
+        <a class="catalogo-area" href="#category=Lenguaje%20y%20habla" title="Ver integrantes de Lenguaje y habla" onclick="window.quartoListingCategory('TGVuZ3VhamUlMjB5JTIwaGFibGE='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Lenguaje y habla</a>
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
       
     </div>
     
@@ -1378,16 +1392,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Mariana Maggio</h3>
     <p class="catalogo-filiacion listing-filiacion">Facultad de Filosofía y Letras, UBA / ITBA</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Tecnología educativa</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Educación</span>
+        <a class="catalogo-area" href="#category=Educaci%C3%B3n" title="Ver integrantes de Educación" onclick="window.quartoListingCategory('RWR1Y2FjaSVDMyVCM24='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Educación</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1407,16 +1421,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Martín De Simone</h3>
     <p class="catalogo-filiacion listing-filiacion">Banco Mundial</p>
     <p class="catalogo-ubicacion listing-ubicacion">Washington DC, Estados Unidos</p>
     <p class="catalogo-especialidad listing-especialidad">Educación</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Educación</span>
+        <a class="catalogo-area" href="#category=Educaci%C3%B3n" title="Ver integrantes de Educación" onclick="window.quartoListingCategory('RWR1Y2FjaSVDMyVCM24='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Educación</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1436,16 +1450,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Martín Olmos</h3>
     <p class="catalogo-filiacion listing-filiacion">CAF – Banco de Desarrollo de América Latina y el Caribe</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Gobernanza, infraestructura pública digital (DPI)</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1465,16 +1479,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Matías Bilkis</h3>
     <p class="catalogo-filiacion listing-filiacion">UNLP y UAI</p>
     <p class="catalogo-ubicacion listing-ubicacion">La Plata, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">IA y computación cuántica</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1494,18 +1508,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Nicolás Nieto</h3>
     <p class="catalogo-filiacion listing-filiacion">Research Center Jülich (FZJ)</p>
     <p class="catalogo-ubicacion listing-ubicacion">Colonia, Alemania</p>
     <p class="catalogo-especialidad listing-especialidad">Modelado predictivo con resonancia magnética, data leakage, armonización de datos</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
       
-        <span class="catalogo-area">Salud</span>
+        <a class="catalogo-area" href="#category=Salud" title="Ver integrantes de Salud" onclick="window.quartoListingCategory('U2FsdWQ='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Salud</a>
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
+      
       
     </div>
     
@@ -1525,18 +1539,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Patricio Del Boca</h3>
     <p class="catalogo-filiacion listing-filiacion">Open Knowledge Foundation</p>
     <p class="catalogo-ubicacion listing-ubicacion">Ámsterdam, Países Bajos</p>
     <p class="catalogo-especialidad listing-especialidad">Gobierno electrónico y data commons</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1556,16 +1570,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Paula Feldman</h3>
     <p class="catalogo-filiacion listing-filiacion">Weill Cornell Medicine</p>
     <p class="catalogo-ubicacion listing-ubicacion">Nueva York, Estados Unidos</p>
     <p class="catalogo-especialidad listing-especialidad">Imágenes médicas, IA generativa</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Visión e imágenes</span>
+        <a class="catalogo-area" href="#category=Visi%C3%B3n%20e%20im%C3%A1genes" title="Ver integrantes de Visión e imágenes" onclick="window.quartoListingCategory('VmlzaSVDMyVCM24lMjBlJTIwaW0lQzMlQTFnZW5lcw=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Visión e imágenes</a>
       
-        <span class="catalogo-area">Salud</span>
+        <a class="catalogo-area" href="#category=Salud" title="Ver integrantes de Salud" onclick="window.quartoListingCategory('U2FsdWQ='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Salud</a>
+      
       
     </div>
     
@@ -1585,16 +1599,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Paula Salerno</h3>
     <p class="catalogo-filiacion listing-filiacion">CELES-UNSAM y CONICET</p>
     <p class="catalogo-ubicacion listing-ubicacion">Buenos Aires, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Sociolingüística y políticas del lenguaje sobre IA</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Lenguaje y habla</span>
+        <a class="catalogo-area" href="#category=Lenguaje%20y%20habla" title="Ver integrantes de Lenguaje y habla" onclick="window.quartoListingCategory('TGVuZ3VhamUlMjB5JTIwaGFibGE='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Lenguaje y habla</a>
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
+      
       
     </div>
     
@@ -1614,18 +1628,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Rodrigo Castro</h3>
     <p class="catalogo-filiacion listing-filiacion">Departamento de Computación, Exactas-UBA y CONICET</p>
     <p class="catalogo-ubicacion listing-ubicacion">Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Simulación, algoritmos, IA, datos</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1645,18 +1659,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Rodrigo Echeveste</h3>
     <p class="catalogo-filiacion listing-filiacion">sinc(i) – CONICET/UNL</p>
     <p class="catalogo-ubicacion listing-ubicacion">Santa Fe, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Equidad algorítmica, NeuroIA, IA en imágenes médicas</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Visión e imágenes</span>
+        <a class="catalogo-area" href="#category=Visi%C3%B3n%20e%20im%C3%A1genes" title="Ver integrantes de Visión e imágenes" onclick="window.quartoListingCategory('VmlzaSVDMyVCM24lMjBlJTIwaW0lQzMlQTFnZW5lcw=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Visión e imágenes</a>
       
-        <span class="catalogo-area">Salud</span>
+        <a class="catalogo-area" href="#category=Salud" title="Ver integrantes de Salud" onclick="window.quartoListingCategory('U2FsdWQ='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Salud</a>
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
       
     </div>
     
@@ -1676,14 +1690,14 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
     <h3 class="listing-nombre anchored">Sergio Candelo</h3>
     <p class="catalogo-filiacion listing-filiacion">Snoop Consulting</p>
     <p class="catalogo-ubicacion listing-ubicacion">La Plata, Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Inteligencia artificial</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Aprendizaje automático</span>
+        <a class="catalogo-area" href="#category=Aprendizaje%20autom%C3%A1tico" title="Ver integrantes de Aprendizaje automático" onclick="window.quartoListingCategory('QXByZW5kaXphamUlMjBhdXRvbSVDMyVBMXRpY28='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Aprendizaje automático</a>
+      
       
     </div>
     
@@ -1703,18 +1717,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Silvana Fumega</h3>
     <p class="catalogo-filiacion listing-filiacion">Global Data Barometer</p>
     <p class="catalogo-ubicacion listing-ubicacion">Argentina</p>
     <p class="catalogo-especialidad listing-especialidad">Gobernanza de datos</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
       
-        <span class="catalogo-area">Datos</span>
+        <a class="catalogo-area" href="#category=Datos" title="Ver integrantes de Datos" onclick="window.quartoListingCategory('RGF0b3M='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Datos</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1736,18 +1750,18 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Soledad Guilera</h3>
     <p class="catalogo-filiacion listing-filiacion">University of California, Berkeley</p>
     <p class="catalogo-ubicacion listing-ubicacion">Berkeley, California, Estados Unidos</p>
     <p class="catalogo-especialidad listing-especialidad">Políticas de IA, gobernanza y preparación institucional</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Gobernanza</span>
+        <a class="catalogo-area" href="#category=Gobernanza" title="Ver integrantes de Gobernanza" onclick="window.quartoListingCategory('R29iZXJuYW56YQ=='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Gobernanza</a>
       
-        <span class="catalogo-area">Políticas públicas</span>
+        <a class="catalogo-area" href="#category=Pol%C3%ADticas%20p%C3%BAblicas" title="Ver integrantes de Políticas públicas" onclick="window.quartoListingCategory('UG9sJUMzJUFEdGljYXMlMjBwJUMzJUJBYmxpY2Fz'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Políticas públicas</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     
@@ -1767,16 +1781,16 @@ window.Quarto = {
     
   </div>
   <div class="catalogo-datos">
-    
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
-    
     <h3 class="listing-nombre anchored">Zaida Ruthb Caiguara Ramirez</h3>
     <p class="catalogo-filiacion listing-filiacion">UCL IOE</p>
     <p class="catalogo-ubicacion listing-ubicacion">Londres, Reino Unido</p>
     <p class="catalogo-especialidad listing-especialidad">IA y educación</p>
     <div class="catalogo-areas">
       
-        <span class="catalogo-area">Educación</span>
+        <a class="catalogo-area" href="#category=Educaci%C3%B3n" title="Ver integrantes de Educación" onclick="window.quartoListingCategory('RWR1Y2FjaSVDMyVCM24='); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;">Educación</a>
+      
+      
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA">Red de la Diáspora 2026</a>
       
     </div>
     

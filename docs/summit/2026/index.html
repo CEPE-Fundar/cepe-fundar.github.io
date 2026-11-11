@@ -487,12 +487,23 @@ ul.task-list li input[type="checkbox"] {
   margin: 0.6rem 0;
 }
 
-.catalogo-area {
+.catalogo-card a.catalogo-area {
   font-size: 0.75rem;
   padding: 0.15rem 0.55rem;
   border-radius: 999px;
   background: var(--hover-color);
   color: var(--accent-color);
+  border-bottom: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.catalogo-card a.catalogo-area:hover,
+.catalogo-card a.catalogo-area:focus {
+  background: var(--accent-color);
+  color: #ffffff;
+  border-bottom: none;
 }
 
 .catalogo-links {
@@ -504,7 +515,6 @@ ul.task-list li input[type="checkbox"] {
 
 .catalogo-card a.catalogo-origen {
   display: inline-block;
-  margin-bottom: 0.35rem;
   font-size: 0.75rem;
   padding: 0.15rem 0.55rem;
   border-radius: 999px;

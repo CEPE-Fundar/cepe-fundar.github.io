@@ -13,16 +13,19 @@
     <% } %>
   </div>
   <div class="catalogo-datos">
-    <% if (item.origen) { %>
-      <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA"><%= item.origen %></a>
-    <% } %>
     <h3 class="listing-nombre"><%= item.nombre %></h3>
     <p class="catalogo-filiacion listing-filiacion"><%= item.filiacion %></p>
     <p class="catalogo-ubicacion listing-ubicacion"><%= item.ubicacion %></p>
     <p class="catalogo-especialidad listing-especialidad"><%= item.especialidad %></p>
     <div class="catalogo-areas">
-      <% for (const c of (item.categories || [])) { %>
-        <span class="catalogo-area"><%= c %></span>
+      <% for (const c of (item.categories || [])) {
+        // Mismo código que usa Quarto para las categorías del costado (UTF-8 → URI → base64)
+        const cat = btoa(encodeURIComponent(c));
+      %>
+        <a class="catalogo-area" href="#category=<%= encodeURIComponent(c) %>" title="Ver integrantes de <%= c %>" onclick="window.quartoListingCategory('<%= cat %>'); document.getElementById('listing-integrantes').scrollIntoView({behavior: 'smooth'}); return false;"><%= c %></a>
+      <% } %>
+      <% if (item.origen) { %>
+        <a class="catalogo-origen" href="diaspora.html" title="Ver la Red de la Diáspora Latinoamericana en IA"><%= item.origen %></a>
       <% } %>
     </div>
     <% if (item.links && item.links.length) { %>

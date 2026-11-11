@@ -351,6 +351,7 @@
   filiacion: "7Puentes S.A."
   ubicacion: "Argentina"
   region: "Argentina"
+  origen: "Red de la Diáspora 2026"
   especialidad: "Diseño de iniciativas de IA, adopción"
   categories: ["Adopción"]
   foto: "fotos/ernesto-mislej.jpg"
@@ -371,6 +372,7 @@
   filiacion: "Cessi"
   ubicacion: "Buenos Aires, Argentina"
   region: "Argentina"
+  origen: "Red de la Diáspora 2026"
   especialidad: "Gobernanza, industria del software, ingeniería y arquitectura de software, gestión de proyectos, recursos humanos, datos"
   categories: ["Gobernanza", "Datos"]
   foto: "fotos/gustavo-guaragna.jpg"
