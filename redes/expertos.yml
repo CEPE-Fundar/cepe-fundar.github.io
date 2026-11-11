@@ -8,7 +8,7 @@
 #   categories: áreas normalizadas para filtrar (lista cerrada, ver abajo)
 #   foto: URL de imagen estable o ruta local (redes/fotos/...). Vacío = iniciales.
 #   links: lista de {url, texto}
-#   origen: etiqueta opcional, p. ej. "Red de la Diáspora 2026" (se muestra arriba del nombre)
+#   origen: etiqueta opcional, p. ej. "Red de la Diáspora 2026" (se muestra al final de las áreas)
 #
 # Áreas usadas: Gobernanza, Políticas públicas, Datos, Educación,
 #   Lenguaje y habla, Visión e imágenes, Aprendizaje automático, Salud, Adopción, Safety
