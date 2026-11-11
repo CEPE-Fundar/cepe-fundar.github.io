@@ -24,6 +24,7 @@
   links:
     - {url: "https://tuqmano.ar", texto: "Web"}
     - {url: "https://github.com/tuqmano", texto: "GitHub"}
+    - {url: "https://fund.ar/equipo/juan-pablo-ruiz-nicolini", texto: "Fundar"}
 
 - nombre: "Matías Bilkis"
   filiacion: "UNLP y UAI"
@@ -345,3 +346,53 @@
   foto: "fotos/soledad-guilera.jpg"
   links:
     - {url: "https://www.linkedin.com/in/soledadguilera/", texto: "LinkedIn"}
+
+- nombre: "Ernesto Mislej"
+  filiacion: "7Puentes S.A."
+  ubicacion: "Argentina"
+  region: "Argentina"
+  especialidad: "Diseño de iniciativas de IA, adopción"
+  categories: ["Adopción"]
+  foto: "fotos/ernesto-mislej.jpg"
+  links:
+    - {url: "https://www.linkedin.com/in/emislej/", texto: "LinkedIn"}
+
+- nombre: "Paula Salerno"
+  filiacion: "CELES-UNSAM y CONICET"
+  ubicacion: "Buenos Aires, Argentina"
+  region: "Argentina"
+  especialidad: "Sociolingüística y políticas del lenguaje sobre IA"
+  categories: ["Lenguaje y habla", "Políticas públicas"]
+  foto: "fotos/paula-salerno.jpg"
+  links:
+    - {url: "https://www.linkedin.com/in/paula-salerno-3a8a336a/", texto: "LinkedIn"}
+
+- nombre: "Gustavo Guaragna"
+  filiacion: "Cessi"
+  ubicacion: "Buenos Aires, Argentina"
+  region: "Argentina"
+  especialidad: "Gobernanza, industria del software, ingeniería y arquitectura de software, gestión de proyectos, recursos humanos, datos"
+  categories: ["Gobernanza", "Datos"]
+  foto: "fotos/gustavo-guaragna.jpg"
+  links:
+    - {url: "https://www.linkedin.com/in/gustavoguaragna/", texto: "LinkedIn"}
+
+- nombre: "Sergio Candelo"
+  filiacion: "Snoop Consulting"
+  ubicacion: "La Plata, Argentina"
+  region: "Argentina"
+  especialidad: "Inteligencia artificial"
+  categories: ["Aprendizaje automático"]
+  foto: "fotos/sergio-candelo.jpg"
+  links:
+    - {url: "https://www.linkedin.com/in/sergio-candelo/", texto: "LinkedIn"}
+
+- nombre: "Diego H. Milone"
+  filiacion: "sinc(i), CONICET y UNL"
+  ubicacion: "Santa Fe, Argentina"
+  region: "Argentina"
+  especialidad: "Deep learning y LLMs, bioinformática, señales e imágenes médicas, equidad y sesgo de modelos, procesamiento de audio, agrotecnología y monitoreo acústico de ganado"
+  categories: ["Aprendizaje automático", "Salud", "Visión e imágenes"]
+  foto: "fotos/diego-h-milone.jpg"
+  links:
+    - {url: "https://scholar.google.com/citations?user=nLd_jfgAAAAJ&hl=en", texto: "Google Scholar"}
