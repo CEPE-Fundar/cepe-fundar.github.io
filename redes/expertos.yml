@@ -401,3 +401,25 @@
   foto: "fotos/diego-h-milone.jpg"
   links:
     - {url: "https://scholar.google.com/citations?user=nLd_jfgAAAAJ&hl=en", texto: "Google Scholar"}
+
+- nombre: "Emiliano Pereiro"
+  filiacion: "Ceibal y UTDT"
+  ubicacion: "Montevideo, Uruguay"
+  region: "Exterior"
+  origen: "Red de la Diáspora 2026"
+  especialidad: "Educación y políticas públicas"
+  categories: ["Educación", "Políticas públicas"]
+  foto: "fotos/emiliano-pereiro.jpg"
+  links:
+    - {url: "https://www.linkedin.com/in/emilianopereiro/", texto: "LinkedIn"}
+
+- nombre: "Julia Pomares"
+  filiacion: "The Global Initiative for Digital Empowerment (GIDE) LATAM"
+  ubicacion: "Buenos Aires, Argentina; Washington DC, EEUU"
+  region: "Argentina"
+  origen: "Red de la Diáspora 2026"
+  especialidad: "Gobernanza, políticas públicas de IA, geopolítica de la IA"
+  categories: ["Gobernanza", "Políticas públicas"]
+  foto: "fotos/julia-pomares.jpg"
+  links:
+    - {url: "https://www.linkedin.com/in/julia-pomares/", texto: "LinkedIn"}
