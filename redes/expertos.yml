@@ -423,3 +423,14 @@
   foto: "fotos/julia-pomares.jpg"
   links:
     - {url: "https://www.linkedin.com/in/julia-pomares/", texto: "LinkedIn"}
+
+- nombre: "Marcos J. Gómez"
+  filiacion: "FaMAF - Universidad Nacional de Córdoba (UNC)"
+  ubicacion: "Córdoba, Argentina"
+  region: "Argentina"
+  origen: "Red de la Diáspora 2026"
+  especialidad: "Educación"
+  categories: ["Educación"]
+  foto: "fotos/marcos-j-gomez.jpg"
+  links:
+    - {url: "https://www.linkedin.com/in/marcos-javier-g%C3%B3mez-ab6a9122/", texto: "LinkedIn"}
