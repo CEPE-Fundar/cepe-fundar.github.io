@@ -9,10 +9,10 @@ editor:
 ### **INFORMES:**
 
 📄 **ARGENTINA**  
-[⬇️ Descargar](https://drive.google.com/file/d/1uXZyQ8aqcDyxy2vtqSgQsRxEbEMk4E0q/view?usp=drive_link)
+[⬇️ Descargar](informes/encuesta_adopcion_arg.pdf)
 
 📄 **URUGUAY**  
-[⬇️ Descargar](https://drive.google.com/file/d/1AJtLsLVoz8QJ5BTLwsAX7GO4lrBfOBKl/view?usp=drive_link)
+[⬇️ Descargar](informes/encuesta_adopcion_uru.pdf)
 
 
 
